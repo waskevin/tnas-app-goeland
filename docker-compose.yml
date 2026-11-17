@@ -1,9 +1,6 @@
 services:
   goeland:
-    image: 
-slurdge/goeland
-:
-v0.29.2
+    image: slurdge/goeland:v0.29.2
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
