@@ -1,0 +1,13 @@
+{
+  "name": "Goeland",
+  "source": "https://github.com/slurdge/goeland",
+  "docker_image": "slurdge/goeland:v0.29.2",
+  "version": "v0.29.2",
+  "repository": "https://github.com/waskevin/tnas-app-goeland",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "Goeland container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
