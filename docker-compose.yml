@@ -4,3 +4,6 @@ services:
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+    volumes:
+      - ./config.toml:/data/config.toml:ro
+      - ./data:/data

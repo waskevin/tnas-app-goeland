@@ -9,6 +9,7 @@ Goeland 是一个可在自有 NAS 上运行的容器应用。
 - 上游项目：https://github.com/slurdge/goeland
 - Docker 镜像：slurdge/goeland:v0.29.2
 - 项目仓库：https://github.com/waskevin/tnas-app-goeland
+- 类型：纯 daemon，无网页入口；预检以真实 RSS 抓取、调度和容器日志作为运行证据。
 
 ## 双架构支持
 
@@ -25,7 +26,7 @@ Goeland 是一个可在自有 NAS 上运行的容器应用。
 docker run -d --name goeland --restart unless-stopped -e TZ=Asia/Shanghai slurdge/goeland:v0.29.2
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+请复制 `config.toml.example` 为 `config.toml` 后按上游文档填写 RSS 源和 SMTP 参数；仓库不包含密码、令牌或私钥。`destination="terminal"` 与 `dry-run=true` 仅用于本地预检，正式使用时应改为安全的邮件配置。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
 
 ## 配置与数据
 

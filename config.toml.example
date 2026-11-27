@@ -1,0 +1,19 @@
+loglevel = "info"
+dry-run = true
+run-at-startup = true
+database = "/data/goeland.db"
+
+[email]
+host = "smtp.example.com"
+port = 587
+authentication = "plain"
+
+[sources.hackernews]
+type = "feed"
+url = "https://hnrss.org/newest"
+filters = ["all"]
+
+[pipes.hackernews]
+source = "hackernews"
+destination = "terminal"
+cron = "@every 1h"
