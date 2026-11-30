@@ -8,6 +8,5 @@
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Goeland container application prepared for TerraMaster TOS",
-  "submission_status": "submitted_pending_review"
+  "description": "Goeland container application prepared for TerraMaster TOS"
 }
